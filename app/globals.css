@@ -1,0 +1,84 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@theme {
+  --color-surface: var(--theme-surface);
+  --color-surface-dim: var(--theme-surface-dim);
+  --color-surface-variant: var(--theme-surface-variant);
+  --color-charcoal: var(--theme-charcoal);
+  --color-soft-green: var(--theme-soft-green);
+  --color-muted-pink: var(--theme-muted-pink);
+  --color-lavender: var(--theme-lavender);
+  --color-peach: var(--theme-peach);
+  --color-soft-yellow: var(--theme-soft-yellow);
+  --color-outline-variant: var(--theme-outline-variant);
+
+  --font-headline: var(--font-patrick-hand), cursive;
+  --font-body: var(--font-poppins), sans-serif;
+  
+  --spacing-sidebar: 180px;
+}
+
+:root {
+  --theme-surface: #FCF9F2;
+  --theme-surface-dim: #dcdad3;
+  --theme-surface-variant: #e5e2db;
+  --theme-charcoal: #222222;
+  --theme-soft-green: #DCF5D6;
+  --theme-muted-pink: #FFD1D1;
+  --theme-lavender: #E9E0FF;
+  --theme-peach: #FFC3A0;
+  --theme-soft-yellow: #FFF3C4;
+  --theme-outline-variant: #d5c3b9;
+}
+
+.dark {
+  --theme-surface: #222222;
+  --theme-surface-dim: #2f2f2f;
+  --theme-surface-variant: #3d3d3d;
+  --theme-charcoal: #FCF9F2;
+  --theme-soft-green: #375132;
+  --theme-muted-pink: #683b3b;
+  --theme-lavender: #4c4164;
+  --theme-peach: #75442b;
+  --theme-soft-yellow: #695e34;
+  --theme-outline-variant: #4a4a4a;
+}
+
+body {
+  background-color: var(--theme-surface);
+  color: var(--theme-charcoal);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+@utility hand-border {
+  border: 2px solid var(--color-charcoal);
+}
+@utility hand-border-b {
+  border-bottom: 2px solid var(--color-charcoal);
+}
+@utility hand-border-l {
+  border-left: 2px solid var(--color-charcoal);
+}
+@utility hand-border-r {
+  border-right: 2px solid var(--color-charcoal);
+}
+@utility hand-border-t {
+  border-top: 2px solid var(--color-charcoal);
+}
+
+@utility hand-shadow {
+  box-shadow: 3px 3px 0px var(--color-charcoal);
+}
+@utility hand-shadow-active {
+  box-shadow: 0px 0px 0px var(--color-charcoal);
+}
+
+@utility hide-scrollbar {
+  -ms-overflow-style: none; /* IE and Edge */
+  scrollbar-width: none; /* Firefox */
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
